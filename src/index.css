@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@theme {
+  --font-sans: "Cairo", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #6366f1; /* Blue-Purple */
+  --color-secondary: #10b981; /* Turquoise Green */
+  --color-accent: #f59e0b; /* Gold */
+  --color-bg: #f8fafc;
+  --color-sidebar: #1e293b;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-slate-900 font-sans antialiased;
+  }
+}
+
+.rtl {
+  direction: rtl;
+}
+
+.ltr {
+  direction: ltr;
+}
+
+/* Custom scrollbar for RTL */
+.scrollbar-rtl {
+  scrollbar-gutter: stable;
+}
+
